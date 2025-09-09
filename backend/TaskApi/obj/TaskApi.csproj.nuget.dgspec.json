@@ -1,36 +1,30 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\SakshamDubey\\Desktop\\fullstack-practice\\backend\\TaskApi\\TaskApi.csproj": {}
+    "C:\\Users\\saksham dubey\\OneDrive\\Desktop\\Task-Manager\\Task-Manager\\backend\\TaskApi\\TaskApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\SakshamDubey\\Desktop\\fullstack-practice\\backend\\TaskApi\\TaskApi.csproj": {
+    "C:\\Users\\saksham dubey\\OneDrive\\Desktop\\Task-Manager\\Task-Manager\\backend\\TaskApi\\TaskApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\SakshamDubey\\Desktop\\fullstack-practice\\backend\\TaskApi\\TaskApi.csproj",
+        "projectUniqueName": "C:\\Users\\saksham dubey\\OneDrive\\Desktop\\Task-Manager\\Task-Manager\\backend\\TaskApi\\TaskApi.csproj",
         "projectName": "TaskApi",
-        "projectPath": "C:\\Users\\SakshamDubey\\Desktop\\fullstack-practice\\backend\\TaskApi\\TaskApi.csproj",
-        "packagesPath": "C:\\Users\\SakshamDubey\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\SakshamDubey\\Desktop\\fullstack-practice\\backend\\TaskApi\\obj\\",
+        "projectPath": "C:\\Users\\saksham dubey\\OneDrive\\Desktop\\Task-Manager\\Task-Manager\\backend\\TaskApi\\TaskApi.csproj",
+        "packagesPath": "C:\\Users\\saksham dubey\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\saksham dubey\\OneDrive\\Desktop\\Task-Manager\\Task-Manager\\backend\\TaskApi\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\SakshamDubey\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\saksham dubey\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
-          "net9.0"
+          "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net9.0": {
-            "targetAlias": "net9.0",
+          "net8.0": {
+            "targetAlias": "net8.0",
             "projectReferences": {}
           }
         },
@@ -43,16 +37,15 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.100"
+        }
       },
       "frameworks": {
-        "net9.0": {
-          "targetAlias": "net9.0",
+        "net8.0": {
+          "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
-              "version": "[9.0.0, )"
+              "version": "[8.0.0, )"
             },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
@@ -84,7 +77,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
